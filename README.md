@@ -1,4 +1,4 @@
-# conflict[README.md](https://github.com/user-attachments/files/36535234/README.md)
+# [README.md](https://github.com/user-attachments/files/36535234/README.md)
 # Replication package
 
 **Paper:** *Natal Versus Affinal Intergenerational Conflict and Married Women's Depressive Symptoms in South Korea: The Moderating Role of Marital Quality*
